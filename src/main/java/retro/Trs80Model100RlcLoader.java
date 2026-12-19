@@ -29,6 +29,7 @@ import ghidra.app.util.OptionUtils;
 import ghidra.app.util.bin.BinaryReader;
 import ghidra.app.util.bin.ByteProvider;
 import ghidra.app.util.importer.MessageLog;
+import ghidra.app.util.importer.options.IntegerOption;
 import ghidra.app.util.opinion.AbstractProgramWrapperLoader;
 import ghidra.app.util.opinion.LoadSpec;
 import ghidra.framework.model.DomainObject;
@@ -230,7 +231,7 @@ public class Trs80Model100RlcLoader extends AbstractProgramWrapperLoader {
             super.getDefaultOptions(provider, loadSpec, domainObject, isLoadIntoProgram, mirrorFsLayout);
 
         // start is the load address, not the entry point
-        list.add(new Option(RLC_START_OPTION_NAME, RLC_DEFAULT_START_OPTION));
+        list.add(new IntegerOption.Builder(RLC_START_OPTION_NAME).value(RLC_DEFAULT_START_OPTION).build());
 
         return list;
     }
