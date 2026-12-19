@@ -38,6 +38,7 @@ public class Apple2Dos3DskFileSystemFactory implements GFileSystemFactoryBytePro
 
     private boolean isDos3Order;
 
+    @SuppressWarnings("unused")
     @Override
     public boolean probe(ByteProvider provider, FileSystemService fsService, TaskMonitor monitor)
             throws IOException, CancelledException {

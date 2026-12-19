@@ -70,6 +70,8 @@ class Dos3Entry {
 /**
  * TODO: Provide class-level documentation that describes what this file system does.
  */
+
+@SuppressWarnings("unused")
 @FileSystemInfo(type = Apple2Dos3DskFileSystem.FS_TYPE, description = "Apple II DOS 3.3",
         factory = Apple2Dos3DskFileSystemFactory.class)
 public class Apple2Dos3DskFileSystem extends AbstractFileSystem<Dos3Entry> {

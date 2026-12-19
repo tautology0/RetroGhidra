@@ -32,6 +32,8 @@ import ghidra.util.task.TaskMonitor;
 /**
  * A {@link Loader} for loading Agon Light MOS .bin files.
  */
+
+@SuppressWarnings("unused")
 public class AgonMosBinLoader extends AbstractProgramWrapperLoader {
 
     private static final String MOS_NAME = "Agon Light MOS .bin";

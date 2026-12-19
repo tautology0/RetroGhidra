@@ -38,7 +38,8 @@ public class Apple2ProDosDskFileSystemFactory implements GFileSystemFactoryByteP
     private static final int DISK_IMAGE_SIZE = TRACKS * SECTORS_PER_TRACK * SECTOR_SIZE;
 
     private boolean isProDosOrder;
-
+    
+    @SuppressWarnings("unused")
     @Override
     public boolean probe(ByteProvider provider, FileSystemService fsService, TaskMonitor monitor)
             throws IOException {

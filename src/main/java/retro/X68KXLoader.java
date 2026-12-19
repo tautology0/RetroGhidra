@@ -45,7 +45,8 @@ import ghidra.util.task.TaskMonitor;
 
 /**
  * A {@link Loader} for loading Sharp X68000 .X files.
- */
+ */    
+@SuppressWarnings("unused")
 public class X68KXLoader extends AbstractProgramWrapperLoader {
 
     private static final String XX_NAME = "Sharp X68000 .X";

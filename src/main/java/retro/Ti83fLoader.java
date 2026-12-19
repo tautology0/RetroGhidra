@@ -44,7 +44,8 @@ import ghidra.util.task.TaskMonitor;
  * There's a whole bunch of related file formats, magic numbers, and file extensions.
  * It's hard to know which should be supported in the same loader.
  * So for now starting with the one used in the "Matrix Rain" YouTube video: https://github.com/bchiha/Ready-Z80/tree/main/17-TI-84_Programming
- */
+ */    
+@SuppressWarnings("unused")
 public class Ti83fLoader extends AbstractProgramWrapperLoader {
 
     private static final String TI83F_NAME = "TI .8xp";
@@ -85,7 +86,7 @@ public class Ti83fLoader extends AbstractProgramWrapperLoader {
 
         return loadSpecs;
     }
-
+    
     @Override
     protected void load(Program program, ImporterSettings settings)
             throws CancelledException, IOException {

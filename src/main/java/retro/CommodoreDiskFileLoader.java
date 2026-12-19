@@ -37,11 +37,6 @@ import ghidra.program.model.symbol.SourceType;
 import ghidra.program.model.symbol.SymbolTable;
 import ghidra.util.exception.CancelledException;
 import ghidra.util.task.TaskMonitor;
-import retro.Apple2Binary2FileSystem;
-import retro.Apple2Dos3DskFileSystem;
-import retro.Apple2PascalDskFileSystem;
-import retro.Apple2ProDosDskFileSystem;
-import retro.CommodoreD80FileSystem;
 
 /**
 * A {@link Loader} for loading files from RetroGhidra Commodore disk {@link FileSystem}s such as .D80.
@@ -73,7 +68,8 @@ public class CommodoreDiskFileLoader extends AbstractProgramWrapperLoader {
 
         return loadSpecs;
     }
-
+    
+    @SuppressWarnings("unused")
     @Override
     protected void load(Program program, ImporterSettings settings)
             throws CancelledException, IOException {

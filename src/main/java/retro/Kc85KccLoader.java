@@ -112,6 +112,7 @@ public class Kc85KccLoader extends AbstractProgramWrapperLoader {
         return true;
     }
 
+    @SuppressWarnings("unused")
     @Override
     protected void load(Program program, ImporterSettings settings)
             throws CancelledException, IOException {

@@ -34,6 +34,7 @@ public class CommodoreD80FileSystemFactory implements GFileSystemFactoryByteProv
     private static final int D80_FILE_SIZE = 533248;
     private static final int D80_TRACK_39_OFFSET = 0x44E00;
 
+    @SuppressWarnings("unused")
     @Override
     public boolean probe(ByteProvider byteProvider, FileSystemService fsService,
             TaskMonitor monitor) throws IOException, CancelledException {

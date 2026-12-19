@@ -30,7 +30,8 @@ import ghidra.util.task.TaskMonitor;
 
 /**
  * A {@link Loader} for loading TI-99/4A .ctg cartridge files.
- */
+ */    
+@SuppressWarnings("unused")
 public class Ti994TiCtgLoader extends AbstractProgramWrapperLoader {
 
     private static final String CTG_NAME = "TI-99/4A CTG";
@@ -57,7 +58,7 @@ public class Ti994TiCtgLoader extends AbstractProgramWrapperLoader {
 
         return loadSpecs;
     }
-
+    
     @Override
     protected void load(Program program, ImporterSettings settings)
             throws CancelledException, IOException {

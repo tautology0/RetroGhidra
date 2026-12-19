@@ -24,7 +24,6 @@ import ghidra.formats.gfilesystem.*;
 import ghidra.formats.gfilesystem.annotations.FileSystemInfo;
 import ghidra.formats.gfilesystem.fileinfo.FileAttributeType;
 import ghidra.formats.gfilesystem.fileinfo.FileAttributes;
-import ghidra.util.Msg;
 import ghidra.util.exception.CancelledException;
 import ghidra.util.task.TaskMonitor;
 
@@ -108,7 +107,8 @@ public class CommodoreD80FileSystem extends AbstractFileSystem<D80Entry> {
      * 
      * @param monitor A cancellable task monitor.
      * @throws IOException 
-     */
+     */    
+    @SuppressWarnings("unused")
     public void mount(TaskMonitor monitor) throws IOException {
         monitor.setMessage("Opening " + CommodoreD80FileSystem.class.getSimpleName() + "...");
 

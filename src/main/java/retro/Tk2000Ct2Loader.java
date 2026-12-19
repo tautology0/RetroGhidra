@@ -58,6 +58,7 @@ public class Tk2000Ct2Loader extends AbstractProgramWrapperLoader {
         return loadSpecs;
     }
 
+    @SuppressWarnings("unused")
     @Override
     protected void load(Program program, ImporterSettings settings)
             throws CancelledException, IOException {

@@ -38,7 +38,8 @@ import ghidra.util.task.TaskMonitor;
 
 /**
  * A {@link Loader} for loading Sinclair ZX Spectrum Snapshot (SNA) files.
- */
+ */    
+@SuppressWarnings("unused")
 public class SpectrumSnaLoader extends AbstractProgramWrapperLoader {
 
     private static final String ZX_SNA_NAME = "Sinclair ZX Spectrum Snapshot (SNA)";

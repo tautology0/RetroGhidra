@@ -111,6 +111,7 @@ public class Apple2PascalDskFileSystem extends AbstractFileSystem<PascalEntry> {
      *
      * @param monitor A cancellable task monitor.
      */
+    @SuppressWarnings("unused")
     public void mount(TaskMonitor monitor) throws IOException {
         monitor.setMessage("Opening " + Apple2PascalDskFileSystem.class.getSimpleName() + "...");
 

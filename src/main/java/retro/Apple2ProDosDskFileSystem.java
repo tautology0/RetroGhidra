@@ -87,6 +87,8 @@ class ProDosEntry {
 /**
  * TODO: Provide class-level documentation that describes what this file system does.
  */
+
+@SuppressWarnings("unused")
 @FileSystemInfo(type = Apple2ProDosDskFileSystem.FS_TYPE, description = "Apple II ProDOS",
         factory = Apple2ProDosDskFileSystemFactory.class)
 public class Apple2ProDosDskFileSystem extends AbstractFileSystem<ProDosEntry> {
@@ -242,14 +244,14 @@ public class Apple2ProDosDskFileSystem extends AbstractFileSystem<ProDosEntry> {
             mountDirectory(monitor, imageReader, nextDirBlock, currentPath);
         }
     }
-
+    
     private String dateBytesToString(byte[] dateBytes) {
         int year = (dateBytes[1] & 0xff) >> 1;
         int month = ((dateBytes[1] & 0xff) & 1) << 3 | (dateBytes[0] & 0xff) >> 5;
         int day = dateBytes[0] & 0x1f;
         return String.format("%d-%02d-%02d", year, month, day);
     }
-
+    
     private String timeBytesToString(byte[] timeBytes) {
         int hours = timeBytes[2] & 0xff;
         int minutes = timeBytes[3] & 0xff;
@@ -274,12 +276,12 @@ public class Apple2ProDosDskFileSystem extends AbstractFileSystem<ProDosEntry> {
         byte[] buffer = reader.readByteArray(offset, SECTOR_SIZE);
         return buffer;
     }
-
+    
     private long blockNumberToOffset(int blockNum) {
         int[] ts = getTrackAndSector(blockNum);
         return logicalTrackAndSectorToOffset(ts[0], ts[1]);
     }
-
+    
     private long[] blockNumberToOffsets(int blockNum) {
         int[] ts = getTrackAndSector(blockNum);
         return new long[] {

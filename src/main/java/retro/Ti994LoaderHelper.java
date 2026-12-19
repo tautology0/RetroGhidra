@@ -34,6 +34,7 @@ import ghidra.program.model.symbol.SymbolTable;
 import ghidra.program.model.util.CodeUnitInsertionException;
 import ghidra.util.Msg;
 
+@SuppressWarnings("unused")
 public class Ti994LoaderHelper {
 
     private static final int TIF_OFF_FILE_STATUS_FLAGS = 0x0a;
