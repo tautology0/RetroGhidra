@@ -266,6 +266,7 @@ public class Ti994LoaderHelper {
                 int numL3 = (reader.readByte(ha.getOffset() + 1) << 8) | reader.readByte(ha.getOffset());
                 if (numL3 > 0) comment += " (" + numL3 + ")";
                 break;
+            default: break;
             }
             listing.setComment(ha, CommentType.EOL, comment);
             ha = ha.add(size);
